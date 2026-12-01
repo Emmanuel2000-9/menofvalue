@@ -1,0 +1,2 @@
+import Link from 'next/link'
+export default function AdminLayout({ children }: { children: React.ReactNode }) { return <div className="admin-shell"><aside className="admin-sidebar"><Link href="/admin" className="wordmark">MOV <span>ADMIN</span></Link><nav><Link href="/admin">Overview</Link><Link href="/admin/products">Products</Link><Link href="/admin/orders">Orders</Link><Link href="/admin/customers">Customers</Link></nav><Link href="/" className="admin-store">← Back to store</Link></aside><main className="admin-main">{children}</main></div> }
